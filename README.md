@@ -26,17 +26,18 @@ I am focused on building projects and becoming a skilled software developer.
 ### 🌍 Smart Tourism Portal
 - Developed a web-based platform connecting tourists, vendors, and administrators  
 - Designed system structure for better user interaction  
-- Implemented efficient data handling  
+- Implemented efficient data handling
+
+### 🔐 Secure Card Vault System
+- Developed a Java-based secure card management application using AES encryption and tokenization
+- Integrated MySQL for secure data storage and payment simulation
+- Implemented transaction management and validation
+- Designed a modular architecture for maintainability 
 
 ### 🌱 Precision Smart Irrigation System (SIH)
 - Built an IoT-based irrigation system using sensors  
 - Implemented automated decision-making  
-- Improved water usage efficiency  
-
-### 💊 Automatic Medical Pillbox
-- Designed a system for time-based medication dispensing  
-- Developed scheduling logic for automated operation  
-- Improved usability for elderly users  
+- Improved water usage efficiency   
 
 ---
 
